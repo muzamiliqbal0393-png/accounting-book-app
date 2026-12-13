@@ -6,7 +6,7 @@
   "functions": {
     "api/index.py": {
       "maxDuration": 30,
-      "includeFiles": ["app.py", "templates/**", "static/**"]
+      "includeFiles": "{app.py,templates/**,static/**}"
     }
   }
 }
