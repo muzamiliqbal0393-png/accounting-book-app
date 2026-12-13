@@ -1,12 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/api/index" }
-  ],
   "functions": {
-    "api/index.py": {
+    "app.py": {
       "maxDuration": 30,
-      "includeFiles": "{app.py,templates/**,static/**}"
+      "excludeFiles": "{tests/**,*.sqlite3,Accounting_Book_Demo/**}"
     }
   }
 }
