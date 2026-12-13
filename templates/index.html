@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accounting Book</title>
+<link rel="stylesheet" href="{{ url_for('static',filename='vendor/css/all.min.css') }}">
+<link rel="stylesheet" href="{{ url_for('static',filename='styles.css') }}">
+</head>
+<body>
+<div id="authScreen" class="auth-screen"><div class="auth-card"><div class="brand auth-brand"><div class="brand-mark"><img src="{{ url_for('static',filename='mizanbooks_logo.png') }}" alt="Accounting Book logo"></div><div><b>Accounting Book</b><small>ACCOUNTING BOOK</small></div></div><div id="authContent" class="auth-content">Checking sign-in…</div></div></div>
+<div class="app-shell" id="appShell" hidden>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark"><img src="{{ url_for('static',filename='mizanbooks_logo.png') }}" alt="Accounting Book logo"></div><div><b>Accounting Book</b><small>ACCOUNTING BOOK</small></div></div>
+    <div class="side-label">WORKSPACE</div>
+    <nav id="navigation">
+      <button class="nav-item active" data-page="dashboard"><i class="fa-solid fa-chart-pie"></i> Dashboard</button>
+      <button class="nav-item" data-page="business"><i class="fa-regular fa-building"></i> Business Information</button>
+      <button class="nav-item" data-page="accounts"><i class="fa-solid fa-list-check"></i> Accounts</button>
+      <button class="nav-item" data-page="stock"><i class="fa-solid fa-boxes-stacked"></i> Stock Management</button>
+      <button class="nav-item" data-page="transactions"><i class="fa-solid fa-pen-to-square"></i> New Transaction</button>
+      <button class="nav-item" data-page="delete-transactions"><i class="fa-solid fa-rotate-left"></i> Delete Transactions</button>
+      <div class="side-label nav-subtitle">ACCOUNTING CYCLE</div>
+      <button class="nav-item" data-page="journal"><i class="fa-solid fa-book"></i> General Journal</button>
+      <button class="nav-item" data-page="ledger"><i class="fa-solid fa-book-open"></i> General Ledger</button>
+      <button class="nav-item" data-page="trial-balance"><i class="fa-solid fa-scale-balanced"></i> Trial Balance</button>
+      <button class="nav-item" data-page="adjustments"><i class="fa-solid fa-sliders"></i> Adjusting Entries</button>
+      <button class="nav-item" data-page="adjusted-trial-balance"><i class="fa-solid fa-table-list"></i> Adjusted Trial Balance</button>
+      <button class="nav-item" data-page="trading"><i class="fa-solid fa-arrow-right-arrow-left"></i> Trading Account</button>
+      <button class="nav-item" data-page="profit-loss"><i class="fa-solid fa-chart-line"></i> Profit &amp; Loss Account</button>
+      <button class="nav-item" data-page="balance-sheet"><i class="fa-regular fa-file-lines"></i> Balance Sheet</button>
+      <button class="nav-item" data-page="closing"><i class="fa-solid fa-lock"></i> Closing Entries</button>
+      <button class="nav-item" data-page="post-closing"><i class="fa-solid fa-circle-check"></i> Post-Closing TB</button>
+      <div class="side-label nav-subtitle">TOOLS</div>
+      <button class="nav-item" data-page="reports"><i class="fa-regular fa-folder-open"></i> Reports</button>
+      <button class="nav-item" data-page="settings"><i class="fa-solid fa-gear"></i> Settings &amp; Import</button>
+    </nav>
+    <div class="sidebar-foot"><span class="status-dot"></span> <span id="databaseStatus">Local database active</span></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="mobile-menu" id="menuToggle"><i class="fa-solid fa-bars"></i></button><div class="crumb"><span>Workspace</span><i class="fa-solid fa-chevron-right"></i><b id="crumbTitle">Dashboard</b></div><div class="top-actions"><span class="period-chip"><i class="fa-regular fa-calendar"></i><span id="periodTop">Jan 1 – Mar 31, 2026</span></span><button class="icon-btn" title="Refresh" id="refreshBtn"><i class="fa-solid fa-rotate"></i></button><button class="btn btn-outline logout-btn" id="logoutBtn" hidden><i class="fa-solid fa-arrow-right-from-bracket"></i> Sign out</button><div class="avatar" id="userAvatar">A</div></div></header>
+    <section id="view" class="page-content"></section>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+</div>
+<script src="{{ url_for('static',filename='vendor/chart.umd.min.js') }}"></script>
+<script src="{{ url_for('static',filename='app.js') }}"></script>
+</body></html>

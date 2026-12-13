@@ -1,0 +1,5 @@
+date,description,account_code,debit,credit,reference
+2026-01-05,DEMO ONLY: Owner contributes cash,1000,50000.00,0.00,DEMO-001
+2026-01-05,DEMO ONLY: Owner contributes cash,3000,0.00,50000.00,DEMO-001
+2026-01-10,DEMO ONLY: Buy office supplies for cash,6080,1500.00,0.00,DEMO-002
+2026-01-10,DEMO ONLY: Buy office supplies for cash,1000,0.00,1500.00,DEMO-002
